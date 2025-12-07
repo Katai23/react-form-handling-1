@@ -16,7 +16,10 @@
 .buttons {
   display: flex;
   gap: 20px;
-  font-size: xx-large;
+  justify-content: center;
+}
+.buttons button {
+ font-size: xx-large;
 }
 
 .input-container {
